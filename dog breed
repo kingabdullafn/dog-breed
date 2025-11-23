@@ -1,0 +1,15 @@
+class dog:
+
+    #Create init fam method
+    def __init__(self, colour, breed,):
+
+        #bind the arguements
+        self.colour = colour
+        self.breed = breed
+      
+#Object creation
+modelX =  dog ("red", "labradoodle")
+
+#Access and print object properties
+print("Breed Colour:", modelX.colour)
+print("Breed Type:", modelX.breed)
